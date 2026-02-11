@@ -1,0 +1,12 @@
+# Codecov configuration - basic settings
+# This file sets a project-wide coverage target of 80%.
+coverage:
+  status:
+    project:
+      default:
+        target: 80%
+        # Threshold is allowed change to consider (optional)
+        threshold: 0
+
+# Note: CI will also fail early via pytest --cov-fail-under=80
+# Ensure you add CODECOV_TOKEN to repository secrets if the repo is private.
